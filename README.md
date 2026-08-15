@@ -9,6 +9,11 @@ This project is my capstone for the FlyRank AI Internship program. It demonstrat
 - JavaScript
 - Tailwind CSS
 
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) v18 or later (LTS recommended)
+- npm (included with Node.js)
+
 ## Getting Started
 
 ```bash
